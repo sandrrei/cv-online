@@ -18,6 +18,10 @@ WORKDIR /usr/src/app
 
 ENV NODE_ENV=production
 
+# Headless Chromium for the PDF version of the CV (/cv.pdf)
+RUN apk add --no-cache chromium nss freetype harfbuzz ttf-liberation
+ENV CHROME_PATH=/usr/bin/chromium
+
 COPY package*.json ./
 
 RUN npm install --production && npm cache clean --force

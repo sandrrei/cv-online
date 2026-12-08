@@ -7,6 +7,8 @@ services:
       - "3006:3000" # host port 3006 -> container port 3000
     environment:
       - PORT=3000
+      # Secret for the full PDF (phone + photo): /cv.pdf?key=...  Set it in a .env file next to this one.
+      - CV_PDF_KEY=${CV_PDF_KEY:-}
     volumes:
       - ./data:/usr/src/app/data
     # networks:

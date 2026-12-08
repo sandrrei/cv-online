@@ -32,6 +32,11 @@ export class CvService {
     }
   }
 
+  // The file the CV is currently read from (cv.json, or the example as a fallback)
+  getSourceFile(): string {
+    return fs.existsSync(this.cvFile) ? this.cvFile : this.exampleFile;
+  }
+
   getProfile() {
     this.load();
     return this.profile;

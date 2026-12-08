@@ -9,3 +9,5 @@ README.md
 # personal data and runtime state: mounted as a volume, never baked into the image
 data/cv.json
 data/metrics.json
+data/photo.*
+data/*.bak*

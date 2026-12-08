@@ -3,7 +3,10 @@ dist/
 *.log
 .env
 .env.*
+!.env.example
 
 # Personal data and runtime state (mounted into the container as ./data)
 data/cv.json
 data/metrics.json
+data/photo.*
+data/*.bak*

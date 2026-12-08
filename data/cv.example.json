@@ -9,10 +9,24 @@
   "tagline": "Automate the boring parts, observe everything else.",
   "status": "🟢 Systems operational — Open for SRE / Platform Engineering roles",
   "bio": "Example profile: replace this file with your own CV (data/cv.json). SRE with experience running Kubernetes in production, building CI/CD pipelines and improving incident response.",
+  "summary": "Optional: a longer summary used in the PDF instead of bio.",
   "skills": {
-    "Cloud & DevOps": ["Kubernetes", "Terraform", "Docker", "GitHub Actions"],
-    "Observability": ["Prometheus", "Grafana", "Loki"],
-    "Languages": ["Go", "Python", "Bash"]
+    "Cloud & DevOps": [
+      "Kubernetes",
+      "Terraform",
+      "Docker",
+      "GitHub Actions"
+    ],
+    "Observability": [
+      "Prometheus",
+      "Grafana",
+      "Loki"
+    ],
+    "Languages": [
+      "Go",
+      "Python",
+      "Bash"
+    ]
   },
   "experience": [
     {
@@ -31,6 +45,19 @@
       "highlights": [
         "Automated server provisioning with Ansible."
       ]
+    }
+  ],
+  "education": [
+    {
+      "title": "BSc in Computer Science",
+      "place": "Example University",
+      "period": "2014 - 2018"
+    }
+  ],
+  "extras": [
+    {
+      "label": "Languages",
+      "value": "English (Native), Portuguese (B2)"
     }
   ],
   "projects": [
